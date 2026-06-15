@@ -1,0 +1,37 @@
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+image_validator_venv/
+
+# Logs
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE/project settings
+.vscode/
+.idea/
+
+# Uploaded user files (not needed in repo)
+uploads/
+
+# Model weights (large files, can be tracked separately if needed)
+weights/
+
+# Sample images (optional: ignore if they’re just test data)
+sample_images/
+
+# Environment variables
+.env
+
+# Build artifacts
+*.egg-info/
+dist/
+build/
